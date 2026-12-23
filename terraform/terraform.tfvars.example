@@ -1,2 +1,5 @@
-# Ejemplo de variables no sensibles.
-# No almacenes credenciales ni secretos en este archivo.
+project_name        = "solemne2-devops"
+location            = "chilecentral"
+vm_size             = "Standard_B2ats_v2"
+admin_username      = "azureuser"
+ssh_public_key_path = "~/.ssh/id_rsa_azure.pub"
