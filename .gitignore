@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+crash.log
+
+# Secrets / credentials
+.env
+*.pem
+*.key
+secrets.*
+!*.example
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Variables locales y archivos de inventario
+*.tfvars
+ansible/inventory.ini
